@@ -1,7 +1,10 @@
+html {
+  background-color: #e4fcff;
+}
+
 * {
   box-sizing: border-box; 
   font-family: "Georgia", serif;
-  background-color: #e4fcff;
 }
 
 .container {
@@ -51,6 +54,12 @@ caption {
   margin-bottom: 8px;
 }
 
+footer {
+  background-color: rgb(177, 233, 255);
+  padding: 12px;
+  margin-top: 16px;
+  text-align: center;
+}
 
 /* mobile */
 @media all and (min-width: 375px) {
