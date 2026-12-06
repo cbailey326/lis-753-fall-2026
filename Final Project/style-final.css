@@ -10,6 +10,7 @@ html {
 header {
   background-color: dodgerblue;
   padding: 20px;
+  margin-bottom: 16px;
 }
 
 .container {
@@ -33,6 +34,9 @@ header {
 #confirm-message {
   margin: 12px;
   font-style: italic;
+  border: 1px solid black;
+  padding: 8px;
+  background-color: azure;
 }
 
 table {
@@ -59,6 +63,11 @@ caption {
   margin-bottom: 8px;
 }
 
+aside {
+  background-color: skyblue;
+  padding: 12px;
+}
+
 footer {
   display: flex;
   gap: 100px;
@@ -71,13 +80,6 @@ footer {
 
 #services-info {
   background-color: azure;
-}
-
-#row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-  text-align: center;
 }
 
 #service-caption {
@@ -128,6 +130,13 @@ img {
     border: 1px solid black;
   }
 
+  #row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    text-align: center;
+  }
+
 }
 
 /* table fix for small screens */
@@ -170,6 +179,13 @@ img {
     text-align: center;
     justify-content: center;
     border: 1px solid black;
+  }
+
+  #row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    text-align: center;
   }
 
 }
