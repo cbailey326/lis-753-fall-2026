@@ -82,7 +82,7 @@ footer {
   background-color: azure;
 }
 
-#service-caption {
+#caption {
   border: 1px solid black;
   padding: 8px;
   background-color: skyblue;
@@ -90,10 +90,15 @@ footer {
   border-collapse: collapse;
 }
 
-#service-description {
+#description {
   border: 1px solid black;
   padding: 8px;
   margin-top: 0;
+}
+
+#resources {
+  background-color: azure;
+  padding: 12px;
 }
 
 img {
