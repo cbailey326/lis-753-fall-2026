@@ -7,6 +7,11 @@ html {
   font-family: "Georgia", serif;
 }
 
+header {
+  background-color: dodgerblue;
+  padding: 20px;
+}
+
 .container {
   max-width: 800px;
   margin: 0 auto;
@@ -55,10 +60,45 @@ caption {
 }
 
 footer {
+  display: flex;
+  gap: 32px;
   background-color: rgb(177, 233, 255);
   padding: 12px;
   margin-top: 16px;
   text-align: center;
+}
+
+#services-info {
+  background-color: azure;
+}
+
+#row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  text-align: center;
+}
+
+#service-caption {
+  border: 1px solid black;
+  padding: 8px;
+  background-color: skyblue;
+  margin-bottom: 0;
+  border-collapse: collapse;
+}
+
+#service-description {
+  border: 1px solid black;
+  padding: 8px;
+  margin-top: 0;
+}
+
+img {
+  max-width: 100%;
+  max-height: 200px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
 }
 
 /* mobile */
